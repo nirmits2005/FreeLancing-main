@@ -359,26 +359,6 @@ We take your privacy and security as seriously as banks do.`,
             </div>
           )}
         </div>
-
-        {/* Bottom CTA */}
-        <div className={`text-center mt-12 sm:mt-16 transition-all duration-1000 delay-600 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="glass-effect rounded-2xl p-6 sm:p-8 max-w-2xl mx-auto">
-            <h3 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white mb-3 sm:mb-4">
-              Still have questions?
-            </h3>
-            <p className="text-sm sm:text-base text-gray-600 dark:text-gray-300 mb-4 sm:mb-6">
-              Our tax experts are here to help you with any specific questions or concerns.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-              <button className="btn-primary text-sm sm:text-base">
-                Contact Support
-              </button>
-              <button className="btn-outline text-sm sm:text-base">
-                Live Chat
-              </button>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   )

@@ -64,6 +64,13 @@ const Pricing = () => {
     }
   ]
 
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section id="pricing" className="section-padding bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800 relative overflow-hidden px-4 sm:px-6 lg:px-8">
       {/* Background decorative elements */}
@@ -183,7 +190,7 @@ const Pricing = () => {
             <p className="text-sm sm:text-base text-gray-600 dark:text-gray-300 mb-4 sm:mb-6">
               Our tax experts are here to help you choose the right plan for your needs.
             </p>
-            <button className="btn-outline text-sm sm:text-base">
+            <button className="btn-outline text-sm sm:text-base" onClick={() => scrollToSection('footer')}>
               Contact Our Experts
             </button>
           </div>

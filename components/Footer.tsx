@@ -6,7 +6,6 @@ import Image from 'next/image'
 const Footer = () => {
   const footerLinks = {
     myITreturn: [
-      'myITreturn Home',
       'Support',
       'Track Refund',
       'About Us',
@@ -58,7 +57,7 @@ const Footer = () => {
   }
 
   return (
-    <footer className="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-white px-4 sm:px-6 lg:px-8">
+    <footer id="footer" className="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-white px-4 sm:px-6 lg:px-8">
       <div className="container-custom py-12 sm:py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8 mb-12">
           {/* Company Info */}

@@ -22,7 +22,7 @@ const Header = () => {
     { name: 'Home', href: '#hero' },
     { name: 'Pricing', href: '#pricing' },
     { name: 'About', href: '#testimonials' },
-    { name: 'Contact', href: '#faq' },
+    { name: 'Contact', href: '#footer' },
   ]
 
   return (
